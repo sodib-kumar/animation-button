@@ -1,0 +1,11 @@
+body { display:grid; place-items:center; min-height:100vh; margin:0; background:#101010; font-family:Arial,sans-serif; }
+.btn { display:inline-flex; height:52px; color:#fff; text-decoration:none; }
+.label { box-sizing:border-box; width:127px; display:grid; place-items:center; background:#212121; border:1px solid #2c2c2c; font-size:14px; font-weight:700; }
+.clip { height:18px; line-height:18px; overflow:hidden; }
+.clip span { display:block; }
+.box { position:relative; width:52px; height:52px; transform:translate(3.4px,3.9px) rotate(8deg); }
+.box { pointer-events:none; }
+.bg { position:absolute; inset:0; background:#707070; border:1px solid #808080; }
+.icon { position:absolute; left:18px; top:18px; width:16px; height:16px; overflow:hidden; }
+.icon svg { position:absolute; inset:0; width:16px; height:16px; fill:none; stroke:#fff; stroke-width:2; }
+.in { transform:translate(-16px,16px); }
